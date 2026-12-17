@@ -1,14 +1,38 @@
-# tday.com for coding agents
+# tday.com: narrated demo videos recorded by your coding agent
 
-Record narrated demo videos of your app with the coding agent you already use. Ask your agent to
-"record a tday.com demo of the newest feature": it starts a separate demo copy of your app on your
-computer, walks through the feature one narrated line at a time, checks the take for anything
-private on screen, and uploads it. tday.com adds the voice, the cursor, the camera moves and the
-style, and the demo arrives in tday.com ready to edit and share.
+tday.com is a plugin for Claude Code, Cursor, Codex and Grok Build that records narrated demo
+videos of the app you are building. Ask your agent to "record a tday.com demo of the newest
+feature": it starts a separate demo copy of your app on your computer, walks through the feature
+one narrated line at a time, checks the take for anything private on screen, and uploads it.
+tday.com adds the voice, the cursor, the camera moves and the style, and the demo arrives in
+tday.com ready to edit and share.
 
-It works with web apps, desktop apps built on Electron, terminal tools, iPhone apps in the iOS
-Simulator, Android apps on the emulator and Mac apps. You need a tday.com account
-([tday.com](https://tday.com)).
+[![Record, re-record and edit a demo: a demo made with tday.com](https://tday.com/api/share/afvbpbyh/thumbnail)](https://tday.com/afvbpbyh)
+
+It works with web apps, desktop apps built on Electron, terminal tools, iPhone apps (in the iOS
+Simulator or on an iPhone on a cable), Android apps (on the emulator or a phone) and Mac apps.
+You need a tday.com account ([tday.com](https://tday.com)); there is a free plan.
+
+## What to ask your agent
+
+- "Record a tday.com demo of the newest feature."
+- "Record a demo of the checkout flow."
+- "Record a terminal demo of the init command."
+- "Record a demo of the settings screen in the iOS Simulator."
+- "Which features have no demo yet?"
+- "Which docs pages still need a demo?"
+- "The billing page changed. Record its demo again."
+
+## What you get
+
+- **A narrated video of your real app.** A voiceover, a cursor, camera moves, captions, title and
+  end cards and music, made from the lines your agent wrote while it clicked through the feature.
+- **A demo you can edit.** Change what a line says, the timeline or the style in tday.com, and
+  render a new cut without recording again.
+- **A link and an embed.** Share the demo with a link, or put it in your docs. When you record it
+  again, the same link and every embed play the new take.
+- **No recording by hand.** Your agent reads your code to know what to show, runs the app itself
+  and records it. After a change, ask again.
 
 ## Install
 
@@ -61,6 +85,25 @@ the computer uses it. It lasts 90 days.
 In Claude Code you can also type `/tday:demo` (optionally with a feature name) or
 `/tday:demos-needed` to see which features have no demo yet.
 
+## Questions
+
+**Can Claude Code record a demo video of my app?** Yes. With this plugin, Claude Code (or Cursor,
+Codex or Grok Build) starts your app, clicks through the feature, writes the narration and records
+it. tday.com voices it and turns it into a finished, editable video.
+
+**How is this different from a screen recorder?** A screen recorder films what you do. Here your
+agent decides what to show from your code, drives the app itself and records it, so a demo takes
+one sentence from you, and recording it again after a change takes one more.
+
+**Does it touch my real app or data?** No. Your agent starts a separate copy of your app with
+throwaway data, and stops to ask before it uses any database, data or key it did not create for
+the demo.
+
+**Does my source code leave my computer?** No. Only the demo footage, the screens you choose to
+upload and the narration do. See [what it runs and what it sends](#what-it-runs-and-what-it-sends).
+
+**What does it cost?** There is a free plan. See [plans and limits](https://docs.tday.com/plans).
+
 ## What it runs and what it sends
 
 - **The tday.com MCP server.** The plugin adds one MCP server, `tday`, which your agent starts with
@@ -89,6 +132,8 @@ The plugin also carries a skill with the steps the agent follows, and the two co
 - [Support](https://tday.com/support)
 - [Privacy policy](https://tday.com/privacy)
 - [Terms](https://tday.com/terms)
+
+If tday.com saves you a recording, a star on this repo helps other developers find it.
 
 ## License
 
